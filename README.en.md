@@ -2,6 +2,8 @@
 
 > A weak-supervision retrieval and reranking pipeline for financial-domain RAG
 
+[中文](README.md) | English
+
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)
 [![License MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [MIT + NO CLAUDE](#license)
 

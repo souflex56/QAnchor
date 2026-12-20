@@ -2,6 +2,8 @@
 
 > 基于弱监督学习的金融领域 RAG 检索排序 Pipeline
 
+中文 | [English](README.en.md)
+
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)
 [![License MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [MIT + NO CLAUDE](#许可协议)
 
