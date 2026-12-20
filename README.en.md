@@ -5,6 +5,7 @@
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)
 ![Best MRR@10](https://img.shields.io/badge/MRR%4010-0.7758-brightgreen.svg)
 ![Status](https://img.shields.io/badge/status-Phase1%20complete-green.svg)
+[![License MIT-NC](https://img.shields.io/badge/license-MIT--NC-orange.svg)](#license)
 
 QAnchor is a retrieval and reranking optimization pipeline for Chinese financial annual-report question answering. It is not designed to train a QA system from scratch. Instead, it addresses a narrower and practical problem: **when chunk-level relevance labels are unavailable, existing question-answer pairs can still be used as weak supervision signals. QAnchor uses Reverse Mining to build training data automatically, fine-tunes a Cross-Encoder Reranker, and measures ranking improvements with Gold Eval.**
 
@@ -275,3 +276,17 @@ This project relies on the following open-source projects for retrieval and eval
 - [BGE-v2-m3](https://huggingface.co/BAAI/bge-m3) - comparison Cross-Encoder Reranker model
 
 **Model replacement**: embedding and reranker model paths are configured through `config/weak_supervision_config.yaml`. When switching rerankers, pay attention to `--pair-format`: different models use different input formats, such as `qwen3_template` for Qwen3 and `hf_pair` for general pair models. The scripts support `auto` detection, and manual specification is also available. See Step 7 in [`docs/reproduction.md`](docs/reproduction.md).
+
+---
+
+## License
+
+Copyright © 2025–2026 souflex56
+
+QAnchor's original code and documentation are licensed under **MIT-NC**, a non-commercial variant of the MIT License. **Commercial use requires prior authorization from the copyright holder.**
+
+For non-commercial purposes, you may use, copy, modify, merge, publish, distribute, and sublicense the code and documentation free of charge. Any copy containing all or a substantial portion of these materials must retain the copyright notice above and these license terms.
+
+The code and documentation are provided as is, without any express or implied warranty. To the extent permitted by applicable law, the authors and copyright holders are not liable for any claims or damages arising from the use of these materials.
+
+Third-party data, models, and dependencies remain subject to their respective licenses.
