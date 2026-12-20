@@ -3,8 +3,6 @@
 > 基于弱监督学习的金融领域 RAG 检索排序 Pipeline
 
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)
-![Best MRR@10](https://img.shields.io/badge/MRR%4010-0.7758-brightgreen.svg)
-![Status](https://img.shields.io/badge/status-Phase1%20complete-green.svg)
 [![License MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [MIT + NO CLAUDE](#许可协议)
 
 QAnchor 是一个面向中文金融年报问答场景的检索排序优化 pipeline。它解决的问题不是"从零训练一个 QA 系统"，而是：**在缺乏文档片段级（chunk-level）相关性标注的情况下，利用已有的问答答案作为弱监督信号，通过 Reverse Mining 自动构造训练数据，微调 Cross-Encoder Reranker，最终以 Gold Eval 量化检索排序增益**。
