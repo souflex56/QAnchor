@@ -5,7 +5,7 @@
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)
 ![Best MRR@10](https://img.shields.io/badge/MRR%4010-0.7758-brightgreen.svg)
 ![Status](https://img.shields.io/badge/status-Phase1%20complete-green.svg)
-[![许可协议 MIT-NC](https://img.shields.io/badge/license-MIT--NC-orange.svg)](#许可协议)
+[![License MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [MIT + NO CLAUDE](#许可协议)
 
 QAnchor 是一个面向中文金融年报问答场景的检索排序优化 pipeline。它解决的问题不是"从零训练一个 QA 系统"，而是：**在缺乏文档片段级（chunk-level）相关性标注的情况下，利用已有的问答答案作为弱监督信号，通过 Reverse Mining 自动构造训练数据，微调 Cross-Encoder Reranker，最终以 Gold Eval 量化检索排序增益**。
 
@@ -283,12 +283,10 @@ Listwise Softmax-CE Loss 直接对齐 MRR/NDCG 的排序目标，相比 Pairwise
 
 ## 许可协议
 
-Copyright © 2025–2026 souflex56
+QAnchor 的原创内容采用 [**MIT + NO CLAUDE（MITNC-1.0）**](https://github.com/the-shop/mitnc)。完整条款见本仓库的 [LICENSE](LICENSE)。
 
-QAnchor 的原创代码和文档采用 **MIT-NC**（基于 MIT 的非商业许可协议）。**商业使用须事先获得版权所有者的授权。**
+**本许可不向 Anthropic, PBC 及第 2 条定义的其他排除对象授予任何权利。** 这包括其关联公司、代表其行事的人员，以及为其利益运行的 Claude 等产品和系统。
 
-出于非商业目的，你可以免费使用、复制、修改、合并、发布、分发和再许可这些代码和文档。凡包含全部或实质性部分的副本，均须保留上述版权声明和本许可条款。
-
-代码和文档按原样提供，不附带任何明示或暗示的担保。在适用法律允许的范围内，作者和版权所有者不对因使用这些材料而产生的索赔或损失承担责任。
+其他用户可使用、修改、分发和销售本项目，**商用无需另行授权**。复制本项目的全部或实质性部分时，须保留版权声明、许可声明和第 2 条。再许可和衍生作品也须遵守该排除条款。
 
 第三方数据、模型和依赖库仍适用各自的许可条款。

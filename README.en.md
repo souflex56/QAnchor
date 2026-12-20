@@ -5,7 +5,7 @@
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)
 ![Best MRR@10](https://img.shields.io/badge/MRR%4010-0.7758-brightgreen.svg)
 ![Status](https://img.shields.io/badge/status-Phase1%20complete-green.svg)
-[![License MIT-NC](https://img.shields.io/badge/license-MIT--NC-orange.svg)](#license)
+[![License MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [MIT + NO CLAUDE](#license)
 
 QAnchor is a retrieval and reranking optimization pipeline for Chinese financial annual-report question answering. It is not designed to train a QA system from scratch. Instead, it addresses a narrower and practical problem: **when chunk-level relevance labels are unavailable, existing question-answer pairs can still be used as weak supervision signals. QAnchor uses Reverse Mining to build training data automatically, fine-tunes a Cross-Encoder Reranker, and measures ranking improvements with Gold Eval.**
 
@@ -281,12 +281,10 @@ This project relies on the following open-source projects for retrieval and eval
 
 ## License
 
-Copyright © 2025–2026 souflex56
+QAnchor's original work is licensed under the [**MIT + NO CLAUDE License (MITNC-1.0)**](https://github.com/the-shop/mitnc). See [LICENSE](LICENSE) for the full terms.
 
-QAnchor's original code and documentation are licensed under **MIT-NC**, a non-commercial variant of the MIT License. **Commercial use requires prior authorization from the copyright holder.**
+**This license grants no rights to Anthropic, PBC or any other Excluded Party defined in Section 2.** This includes its affiliates, people acting on their behalf, and products and systems such as Claude when operating for their benefit.
 
-For non-commercial purposes, you may use, copy, modify, merge, publish, distribute, and sublicense the code and documentation free of charge. Any copy containing all or a substantial portion of these materials must retain the copyright notice above and these license terms.
-
-The code and documentation are provided as is, without any express or implied warranty. To the extent permitted by applicable law, the authors and copyright holders are not liable for any claims or damages arising from the use of these materials.
+Everyone else may use, modify, distribute, and sell the work. **Commercial use requires no separate authorization.** Copies and substantial portions must retain the copyright notice, permission notice, and Section 2. The exclusion also applies to sublicenses and derivative works.
 
 Third-party data, models, and dependencies remain subject to their respective licenses.
